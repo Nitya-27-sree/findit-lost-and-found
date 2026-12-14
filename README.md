@@ -244,18 +244,20 @@ Add your own screenshots to `screenshots/` and keep the file names below (or edi
 
 ## 12. AI-Assisted Development Using Code0
 
-The assessment requires using the **Code0** VS Code extension. The table below is a **template**: the prompts are suggestions to run in Code0 yourself. The "How Code0 Was Used", "Independent Verification" and "Final Outcome" cells must be filled in **by you**, from what you actually did and observed. Do not claim anything Code0 did not do.
+Code0 (CodeZero) was used through the VS Code extension to explore and analyze the FindIt – Smart Lost and Found Management System repository.
 
-| Development Activity | How Code0 Was Used (fill in) | Independent Verification (fill in) | Final Outcome (fill in) |
+| Development Activity | How Code0 Was Used | Independent Verification | Final Outcome |
 |---|---|---|---|
-| 1. React component development | *Suggested prompt:* "Review `frontend/src/components/FilterBar.jsx` and suggest accessibility improvements (labels, keyboard use, focus states). Explain each change." | *e.g.* Tab through the filters, test with a screen reader, confirm filtering still works | *Your result* |
-| 2. Express REST API development | *Suggested prompt:* "Add an optional `sort` query parameter (`newest`, `oldest`, `name`) to `getItems` in `itemController.js`, whitelisting allowed values." | *e.g.* Test with Postman, add a Jest test, confirm unknown values are ignored | *Your result* |
-| 3. MongoDB schema and database integration | *Suggested prompt:* "Review `models/Item.js` for missing validation or indexes. Explain trade-offs before changing anything." | *e.g.* Compare suggestions with the Mongoose docs; run the integration tests against a test DB | *Your result* |
-| 4. Debugging and error handling | *Suggested prompt:* "Here is the error I get when [paste a real error you hit]. Find the root cause in this repo and propose a minimal fix." | *e.g.* Reproduce the bug first, apply the fix, confirm it is gone and no test broke | *Your result* |
-| 5. Code refactoring and testing | *Suggested prompt:* "Extract the repeated loading/error/fetch logic from `Home.jsx`, `Dashboard.jsx` and `Items.jsx` into a `useFetch` hook without changing behaviour." | *e.g.* `npm run build`, manually click through all three pages, `git diff` review | *Your result* |
+| 1. Project architecture analysis | Asked CodeZero to inspect the frontend, backend, database connection, API routes, and project documentation. | Reviewed the existing project files and compared the explanation with the actual repository structure. | Received an overview of the MERN architecture and the responsibilities of each layer. |
+| 2. Frontend and backend review | Asked CodeZero to identify the main features and explain the frontend and backend structure. | Ran the frontend and backend locally and checked the application in the browser. | Understood the main application features and how the frontend communicates with the backend. |
+| 3. Database and API review | Asked CodeZero to examine the MongoDB connection, Mongoose models, and API routes. | Reviewed the existing database configuration, model, and route files. | Received an explanation of database integration and API functionality. |
+| 4. Documentation review | Asked CodeZero to inspect the README and Postman collection and identify missing documentation. | Compared its suggestions with the existing README and project files. | Identified areas where documentation could be improved. |
 
-Tips: commit before each Code0 session, so `git diff` shows exactly what changed. Review every suggestion before accepting it, and record any suggestion you rejected and why.
+**Independent Verification:** The application was previously run locally, with the frontend and backend starting successfully. The project was also uploaded to the public GitHub repository.
 
+**Final Outcome:** CodeZero was used as an AI-powered repository analysis and documentation-support tool. It helped explain the existing project architecture, features, and possible improvements. During this inspection, no project files were generated, modified, or deleted by CodeZero.
+
+**Note:** CodeZero was used for repository analysis after the application development. It was not used to generate or modify the original application code.
 ## 13. Deployment
 
 **Order:** database → backend → frontend → update CORS.
