@@ -1,0 +1,6 @@
+/** Catches requests that did not match any route. */
+const notFoundMiddleware = (req, res, next) => {
+  res.status(404).json({ success: false, message: `Route not found: ${req.method} ${req.originalUrl}` });
+};
+
+module.exports = notFoundMiddleware;
